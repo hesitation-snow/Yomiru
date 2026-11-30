@@ -4,9 +4,9 @@ on:
   workflow_dispatch:
     inputs:
       tag:
-        description: 'Build tag, for example v1.6.0'
+        description: 'Build tag, for example v1.7.0'
         required: true
-        default: v1.6.0
+        default: v1.7.0
       publish_release:
         description: 'Publish a GitHub Release after building'
         type: boolean

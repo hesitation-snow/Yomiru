@@ -1,37 +1,68 @@
 <div align="center">
-    <img width="200" height="200" src="assets/logo.png">
+
+<a href="https://github.com/hesitation-snow/Yomiru/releases/latest" title="Yomiru — 轻之国度第三方阅读客户端">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/hero-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/readme/hero.svg">
+    <img src="assets/readme/hero.svg" alt="Yomiru — 轻之国度第三方阅读客户端" width="100%">
+  </picture>
+</a>
+
+<br>
+
+[![GitHub Stars](https://img.shields.io/github/stars/hesitation-snow/Yomiru?style=for-the-badge&logo=github&labelColor=231938&color=8b6eff)](https://github.com/hesitation-snow/Yomiru/stargazers)
+[![GitHub Release](https://img.shields.io/github/v/release/hesitation-snow/Yomiru?style=for-the-badge&logo=githubactions&labelColor=231938&color=e05895)](https://github.com/hesitation-snow/Yomiru/releases/latest)
+[![License](https://img.shields.io/github/license/hesitation-snow/Yomiru?style=for-the-badge&labelColor=231938&color=7c8cf8)](./LICENSE)
+[![Platforms](https://img.shields.io/badge/Android%20%7C%20iOS-Flutter%203-6d72f6?style=for-the-badge&logo=flutter&logoColor=white&labelColor=231938)](https://github.com/hesitation-snow/Yomiru/releases/latest)
+[![Telegram](https://img.shields.io/badge/Telegram-群组-4ea8de?style=for-the-badge&logo=telegram&logoColor=white&labelColor=231938)](https://t.me/FurippuFurappazu)
+
 </div>
 
-<div align="center">
-    <h1>Yomiru</h1>
+> [!NOTE]
+> Yomiru 是非官方第三方客户端，仅用于学习与测试。作品与社区数据均来自轻之国度服务；不提供任何绕过访问控制、付费机制或站点限制的功能。
 
-使用 Flutter 开发的 轻之国度 第三方客户端，提供更适合手机和平板设备的阅读、书架和社区浏览体验。
+## ✦ 主要功能
 
-  <img src="assets/screenshot1.jpg" width="20%" alt="home" /><img src="assets/screenshot2.jpg" width="20%" alt="home" /><img src="assets/screenshot3.jpg" width="20%" alt="home" />
-</div>
+<table>
+<tr>
+<td width="50%" valign="top">
+<p><b>📖 阅读体验</b></p>
+<p>支持滚动与翻页双模式阅读，提供简繁体切换、排版调节、插画混排与多种阅读配色。</p>
+</td>
+<td width="50%" valign="top">
+<p><b>👤 个人中心</b></p>
+<p>统一管理书架、阅读历史、消息通知、任务中心与勋章展示，常用功能一目了然。</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<p><b>🎧 有声听书</b></p>
+<p>支持 Android 与 iOS 双端朗读、在线神经网络语音及自定义 TTS，随时用声音陪伴阅读。</p>
+</td>
+<td width="50%" valign="top">
+<p><b>💬 社区与互动</b></p>
+<p>浏览推荐频道、榜单与动态话题，支持查看书评、访问用户主页及参与社区互动。</p>
+</td>
+</tr>
+</table>
 
-Yomiru 是一款面向移动端设备的轻之国度第三方客户端，集小说阅读、书架管理和社区交流于一体。
+## ✦ 下载
 
-- **社区**：支持动态、书评、章节讨论和访问用户主页。
-- **阅读**：支持滚动/翻页阅读、目录、进度记录、正文缓存和简繁体切换。
-- **个人中心**：支持用户资料、粉丝关注、作品书架、勋章中心和任务中心。
-- **使用体验**：采用缓存优先和后台更新，加载速度更快，适配深色模式、平板、大屏和横屏设备。
-- **操作界面**：采用统一的卡片层级，让所有界面保持一致的设计语言。布局会根据设备大小自适应调整，清晰和易于操作。
-  
-## 数据与隐私
+前往 [GitHub Releases](https://github.com/hesitation-snow/Yomiru/releases/latest) 获取最新版本的 Android（`.apk`）与 iOS（`.ipa`）安装包。
 
-- 作品、章节、社区和账号数据来自轻之国度服务。站点接口、访问权限和内容可能变化，实际可用性以服务响应为准。
-- 登录会话凭据通过 `flutter_secure_storage` 保存；主题、阅读偏好、进度及部分缓存保存在本机。
-- 已取得阅读权限的章节正文可能缓存在应用私有目录中；正文缓存不属于加密安全存储。图片和其他公开数据也可能缓存在本机。
+<details>
+<summary><b>从源码构建（Flutter 3 / Dart &gt;=3.12）</b></summary>
 
-## 问题反馈
+```bash
+git clone https://github.com/hesitation-snow/Yomiru.git
+cd Yomiru
+flutter pub get
+flutter build apk --release
+# iOS（仅 macOS）: flutter build ios --release --no-codesign
+```
 
-遇到问题时，请先确认官网是否可以正常访问。若官网也无法访问，可能是官方服务或本地网络出现问题；若官网正常而 Yomiru 仍然异常，再通过“设置 → 反馈问题”提交反馈。
+</details>
 
-## 声明
+## ✦ 开源协议
 
-Yomiru 是非官方第三方客户端，仅用于学习和测试。站点内容和规则可能随时变化，不保证持续可用，亦不提供任何绕过访问控制、付费机制或站点限制的功能。
-
-## 许可证
-
-本项目代码采用 [MIT License](LICENSE)。第三方依赖、轻之国度站点内容及其相关资源分别适用各自的许可或权利声明。
+本项目基于 [MIT License](./LICENSE) 开源。
